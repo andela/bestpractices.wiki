@@ -1,0 +1,7 @@
+| Result | Action |
+|--------|--------|
+| Select a term in the terminal      | double-click on the term |
+| Complete a term on the command line | <kbd>Tab</kbd> |
+| Cancel a command you've typed on the command line | <kbd>Ctrl</kbd> + <kbd>C</kbd> |
+| Pull up a command you've typed in the past | <kbd>Ctrl</kbd> + <kbd>R</kbd>, then start typing command |
+| Open a link in a new tab in Chrome | <kbd>Cmd</kbd> + click   |
