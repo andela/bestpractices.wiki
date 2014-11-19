@@ -15,3 +15,8 @@ Then, to launch yourself into the merge tool, run:
 ```
 $ git mergetool
 ```
+
+There exist some useful GUI tools to help you handle merge conflicts in Git.
+
+Linux: [Meld](http://meldmerge.org)  
+Mac: [SourceTree](http://www.sourcetreeapp.com)
