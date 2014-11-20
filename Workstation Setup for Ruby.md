@@ -11,6 +11,11 @@
   - [ ] `git config --global user.name Your Name`
   - [ ] `git config --global user.email you@example.com`
 
+# Ruby Setup
+- [ ] Install [ruby-install](https://github.com/postmodern/ruby-install)
+- [ ] Use ruby-install to install needed version of ruby (whatever is in PROJECT_ROOT/.ruby-version)
+- [ ] Install [chruby](https://github.com/postmodern/chruby)
+
 # RubyMine Setup #
 - [ ] Install [RubyMine](https://www.jetbrains.com/ruby/download/)
 - [ ] Turn on Autoscroll to/from source (gear at top of Project tool window)
