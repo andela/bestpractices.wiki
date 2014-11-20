@@ -4,6 +4,15 @@
 * ... [homebrew casks](https://github.com/caskroom/homebrew-cask)
 * ... [dotfiles](http://dotfiles.github.io/)
 
+# Homebrew Setup #
+- [ ] Install [homebrew](https://github.com/Homebrew/homebrew)
+
+# Homebrew Libs (TODO: flesh this out...) #
+- [ ] postgres
+- [ ] watch
+- [ ] git (?)
+- [ ] Others???
+
 # Git setup #
 - [ ] Use SSH keys (TODO: details)
 - [ ] Add proper global git config (TODO: anything else?)
