@@ -25,6 +25,7 @@
 - [ ] Install [ruby-install](https://github.com/postmodern/ruby-install) via homebrew: `brew install ruby-install`
 - [ ] Use ruby-install to install needed version of ruby (whatever is in PROJECT_ROOT/.ruby-version): `ruby-install ruby 2.1.4`
 - [ ] Install [chruby](https://github.com/postmodern/chruby) via homebrew: `brew install chruby`
+  - [ ] Configure chruby (see Configuration and Auto Switching sections in chruby docs to add lines to `.bashrc`)
 
 # RubyMine Setup #
 - [ ] Install [RubyMine](https://www.jetbrains.com/ruby/download/)
