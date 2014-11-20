@@ -7,4 +7,4 @@ TODO: flesh out, add links
 # Software
 
 * Skype
-* ScreenHero
+* ScreenHero (unless you can use OSX Screen Sharing)
