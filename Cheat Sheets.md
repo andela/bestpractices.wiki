@@ -1,3 +1,9 @@
+# Cheat Sheets #
+* [Rails Devops Cheatsheet](http://www.rubytune.com/cheat)
+* [Peepcode Rails REST Cheatsheet](http://topfunky.com/clients/peepcode/REST-cheatsheet.pdf)
+
+# Handy Little Time Savers Every Coder Should Know # 
+
 | Result | Action |
 |--------|--------|
 | Select a term in the terminal      | double-click on the term |
