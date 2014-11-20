@@ -12,3 +12,5 @@
 | Pull up a command you've typed in the past | <kbd>Ctrl</kbd> + <kbd>R</kbd>, then start typing command |
 | Open a link in a new tab in Chrome | <kbd>Cmd</kbd> + click   |
 | Move among tabs in most OS X programs | Hold down <kbd>Shift</kbd> and <kbd>Cmd</kbd>, then <kbd>[</kbd> and <kbd>]</kbd> |
+| Copy a selection from the command line | Hold down <kbd>Shift</kbd> and <kbd>Cmd</kbd>, then <kbd>C</kbd> |
+| Paste a selection to the command line | Hold down <kbd>Shift</kbd> and <kbd>Cmd</kbd>, then <kbd>V</kbd> |
