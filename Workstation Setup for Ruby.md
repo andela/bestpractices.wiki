@@ -4,6 +4,9 @@
 * ... [homebrew casks](https://github.com/caskroom/homebrew-cask)
 * ... [dotfiles](http://dotfiles.github.io/)
 
+# SSH Key Generation #
+- [ ] `ssh-keygen -t rsa` # with no passphrase.  Creates keypair in ~/.ssh
+
 # Homebrew Setup #
 - [ ] Install [homebrew](https://github.com/Homebrew/homebrew)
 - [ ] Run `brew doctor` periodically and fix any warnings
