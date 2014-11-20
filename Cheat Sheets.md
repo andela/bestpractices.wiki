@@ -1,6 +1,7 @@
 # Cheat Sheets #
 * [Rails Devops Cheatsheet](http://www.rubytune.com/cheat)
 * [Peepcode Rails REST Cheatsheet](http://topfunky.com/clients/peepcode/REST-cheatsheet.pdf)
+* [Git D3 Visualization](http://onlywei.github.io/explain-git-with-d3/) - A great interactive tool to visualize exactly what git commands are doing.
 
 # Handy Little Time Savers Every Coder Should Know
 
