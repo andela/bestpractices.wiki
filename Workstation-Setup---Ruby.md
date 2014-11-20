@@ -7,5 +7,5 @@
 
 # Git setup #
 
-[] Use SSH keys (TODO: details)
-[] Add proper global git config (e.g. push default = current) (TODO: details)
+- [ ] Use SSH keys (TODO: details)
+- [ ] Add proper global git config (e.g. push default = current) (TODO: details)
