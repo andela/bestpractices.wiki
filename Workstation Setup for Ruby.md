@@ -6,6 +6,7 @@
 
 # Homebrew Setup #
 - [ ] Install [homebrew](https://github.com/Homebrew/homebrew)
+- [ ] Run `brew doctor` periodically and fix any warnings
 
 # Homebrew Libs (TODO: flesh this out...) #
 - [ ] postgres
@@ -21,9 +22,9 @@
   - [ ] `git config --global user.email you@example.com`
 
 # Ruby Setup
-- [ ] Install [ruby-install](https://github.com/postmodern/ruby-install)
-- [ ] Use ruby-install to install needed version of ruby (whatever is in PROJECT_ROOT/.ruby-version)
-- [ ] Install [chruby](https://github.com/postmodern/chruby)
+- [ ] Install [ruby-install](https://github.com/postmodern/ruby-install) via homebrew: `brew install ruby-install`
+- [ ] Use ruby-install to install needed version of ruby (whatever is in PROJECT_ROOT/.ruby-version): `ruby-install ruby 2.1.4`
+- [ ] Install [chruby](https://github.com/postmodern/chruby) via homebrew: `brew install chruby`
 
 # RubyMine Setup #
 - [ ] Install [RubyMine](https://www.jetbrains.com/ruby/download/)
