@@ -5,6 +5,8 @@ Overview:
 * I (Chad Woolley) am working on [a tool, 'gitrflow'](https://github.com/thewoolleyman/gitrflow) to support this workflow, as well as some [documentation on why rebasing is preferred for feature branches](https://github.com/thewoolleyman/gitrflow/blob/master/readme/goals_and_philosophy.md).
 * Finally, an alternative to feature branches (when they are used to hide incomplete features in production) is [Feature Flags/Toggles](http://en.wikipedia.org/wiki/Feature_toggle).
 
+Git Visualization:
+* Also, check out [Git D3 Visualization](http://onlywei.github.io/explain-git-with-d3/) - it is a great interactive tool to visualize exactly what git commands are doing.
 ----
 
 # a **simple** git branching model
