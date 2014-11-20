@@ -4,3 +4,4 @@
 * [Heroku](https://heroku.com) - Cloud hosting for Rails/JS apps
 * [Pivotal Tracker](https://www.pivotaltracker.com) - Collaborative Agile Software Project Management
 * [Slack](https://slack.com/) - Team Communication
+* [LastPass](https://lastpass.com/) - Password / Credential / Key Management
