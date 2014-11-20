@@ -66,7 +66,7 @@ haven't broken anything on master, you are ready to commit and push:
 # If your changes are safe (and you ran tests), commit on master:
 git add -p
 git commit -m "message"
-# if there are conflicts.
+# Ensure you are up to date with master
 git pull --rebase # to get any changes that have happened on master since you started
 git push [origin master]
 ```
