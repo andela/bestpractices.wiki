@@ -54,6 +54,12 @@ git pull origin master
 # If your changes are safe (and you ran tests), commit on master:
 git add -p
 git commit -m "message"
+# IMPORTANT NOTE: Note the --rebase, this is so you don't get merge conflicts.
+#   Remember you should never rebase master itself and force push, but
+#   that's not what you are doing here.  Here, you are just ensuring
+#   that your local changes are rebased ONTO master BEFORE you push them,
+#   and avoiding a possible separate merge-conflict-resolving commit
+# if there are conflicts.
 git pull --rebase # to get any changes that have happened on master since you started
 git push [origin master]
 ```
