@@ -162,15 +162,15 @@ git config branch.<branchname>.rebase true
 
 ### Fixing a Commit Before You Push
 
-- **Firstly, check for the status
+- **Firstly, check for the status**
 - git status
-- **If there was a staged commit and changes was made to the directory, you can roll back the commit with
+- **If there was a staged commit and changes was made to the directory, you can roll back the commit with**
 - git reset HEAD^ 
 - **Check to confirm all the changes you have made to the current project**
 - git diff
 - **Add the changes you intend to commit**
 - git add -p
-- **Do the commit and add your message
+- **Do the commit and add your message**
 - git commit -m "message"
 - **Do the push**
 - git push
