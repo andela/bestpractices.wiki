@@ -1,28 +1,60 @@
+## Set up Express
+
+The first step is to install Yeoman and the Express generator for Yeoman.
 
 ```
 $ npm install -g yo generator-express
+```
+
+Once you've installed the Express generator, run it.
+```
 $ yo express
 ```
 
-Version: Basic
-View engine: Jade
-CSS preprocessor: Sass
-Build tool: Gulp
+Choose the following options when prompted:
 
+- Version: Basic
+- View engine: Jade
+- CSS preprocessor: Sass
+- Build tool: Gulp
+
+## Verify that your Express app works
+
+Run the `gulp` task, then visit `http://localhost:3000` to verify that you see an actual valid web page and not an error. You should see a page that says "Welcome to Express".
 ```
 $ gulp
 ```
 
-See "Welcome to Express"
+## Set up your first test
 
-add spec/test.js
+Let's create a file called `spec/test.js` (you'll have to create the `spec` directory) with the following content:
 
+```javascript
+// spec/test.js
+
+var Browser =  require('zombie');
+
+describe('Home page content', function() {
+  it('contains "coming soon"', function(done) {
+    var browser = new Browser();
+    browser.visit('http://localhost:3000', function() {
+      expect(browser.html('p')).toContain("Coming Soon");
+      done();
+    });
+  });
+});
+```
+
+Now we'll need to get the test to actually run. We'll do this with the help of the `gulp-jasmine` and `zombie` modules. Install both of these.
 ```
 $ npm install --save-dev gulp-jasmine zombie
 ```
 
-gulpfile:
+Next we'll add a `test` task to your `gulpfile.js`. Here's a complete example of a valid `gulpfile` although all you need is the `test` task and the `require` statements to make `jasmine`, `app` and `server` available.
+
 ```javascript
+// gulpfile.js
+
 'use strict';
 
 var gulp = require('gulp'),
@@ -71,3 +103,11 @@ gulp.task('default', [
   'watch'
 ]);
 ```
+
+Now if you run `gulp test` on the command line it should run your test. (It should fail.)
+
+```
+$ gulp test
+```
+
+Change the content of the home page to make the test pass.
