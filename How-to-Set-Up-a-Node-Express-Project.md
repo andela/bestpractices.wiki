@@ -22,7 +22,7 @@ $ npm install --save-dev gulp-jasmine zombie
 ```
 
 gulpfile:
-```
+```javascript
 'use strict';
 
 var gulp = require('gulp'),
