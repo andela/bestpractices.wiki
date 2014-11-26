@@ -114,4 +114,4 @@ $ gulp test
 
 Change the content of the home page to make the test pass.
 
-TODO: Show how to use a non-hard-coded port number that's something other than 3000.
+TODO: Show how to use a non-hard-coded port number that's something other than 3000, which would conflict with the dev server.
