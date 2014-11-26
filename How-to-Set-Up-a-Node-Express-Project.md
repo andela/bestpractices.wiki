@@ -1,3 +1,5 @@
+*This guide is a work in progress.*
+
 ## Set up Express
 
 The first step is to install Yeoman and the Express generator for Yeoman.
