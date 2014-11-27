@@ -1,5 +1,12 @@
 *This guide is a work in progress.*
 
+## Install Node (on OSX via Homebrew)
+
+```
+brew update
+brew install node
+```
+
 ## Set up Express
 
 The first step is to install Yeoman and the Express generator for Yeoman.
