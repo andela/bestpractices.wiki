@@ -34,6 +34,12 @@ Choose the following options when prompted:
 - CSS preprocessor: Sass
 - Build tool: Gulp
 
+## Review the output of the generator and the generated app
+
+* Especially this: "Running bower install & npm install for you to install the required dependencies. If this fails, try running the command yourself"
+* Note that `bower` and `npm` are used for dependency management.
+* Here's a good summary of the various Node package managers and their pros/cons: [Bower vs Browserify](http://ilikekillnerds.com/2014/11/bower-vs-browserify/)
+
 ## Verify that your Express app works
 
 Run the `gulp` task, then visit `http://localhost:3000` to verify that you see an actual valid web page and not an error. You should see a page that says "Welcome to Express".
