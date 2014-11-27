@@ -16,7 +16,7 @@ mkdir myproject
 cd myproject
 ```
 
-The first step is to install Yeoman and the Express generator for Yeoman.
+The first step is to install Yeoman and the [Express generator for Yeoman](https://github.com/petecoop/generator-express).
 
 ```
 $ npm install -g yo generator-express gulp
