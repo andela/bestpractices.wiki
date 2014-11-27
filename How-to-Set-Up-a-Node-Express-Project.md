@@ -12,7 +12,7 @@ brew install node
 The first step is to install Yeoman and the Express generator for Yeoman.
 
 ```
-$ npm install -g yo generator-express
+$ npm install -g yo generator-express gulp
 ```
 
 Once you've installed the Express generator, run it.
