@@ -9,6 +9,13 @@ brew install node
 
 ## Set up Express
 
+Make a directory for your project and change to it:
+
+```
+mkdir myproject
+cd myproject
+```
+
 The first step is to install Yeoman and the Express generator for Yeoman.
 
 ```
