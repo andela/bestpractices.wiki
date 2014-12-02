@@ -82,8 +82,8 @@ instead of doing the commit on master.**
 So, use this flow to get on a feature branch, or if you're already on one.
 
 ```
-# let's branch to make changes
-git checkout -b my-new-feature
+# let's branch to make changes (omit the -b if the branch already exists)
+git checkout -b my-new-feature 
 
 # make any more required changes...
 
