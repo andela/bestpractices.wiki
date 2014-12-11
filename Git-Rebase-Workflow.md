@@ -12,10 +12,10 @@
 
 ----
 
-# a **simple** git branching model
+# A Rebase-Based Git Branching Model
 
 This is a very simple git workflow. It (and variants) is in use by many people.
-I settled on it after using it very effectively at [Athena](http://athena.ai).
+It has been used effectively on many teams.
 [GitHub](https://github.com) does something similar; Zach Holman mentioned  it
 in [this talk](http://www.youtube.com/watch?v=qyz3jkOBbQY&t=09m12s).
 
@@ -23,8 +23,9 @@ in [this talk](http://www.youtube.com/watch?v=qyz3jkOBbQY&t=09m12s).
 ### The gist
 
 1. `master` must always be deployable.
-1. **all changes** made through feature branches (pull-request + merge)
-1. rebase to avoid/resolve conflicts; merge in to `master`
+1. **all changes** made through feature branches
+1. rebase continually (before beginning work on a feature branch, after pushing to a feature branch) to avoid/resolve conflicts;
+1. merge feature branches back in to `master` with `--no-ff` flag.
 
 Or, as Zach Holman succinctly put it:
 
@@ -194,8 +195,9 @@ useful.
 
 #### DON'Ts
 
+- **DON'T** EVER force push master!  This includes `push +master`
+- **DON'T** rebase the remote `master` (Note that doing `pull --rebase` prior to a push doesn't count at as "remote").
 - **DON'T** merge in broken code.
-- **DON'T** rebase `master`.
 - **DON'T** merge with conflicts. handle conflicts upon rebasing.
   - When rebasing, you should **NEVER** commit a merge conflict!  If you end up with a merge conflict,
     you did something wrong, and should abort and start over.
