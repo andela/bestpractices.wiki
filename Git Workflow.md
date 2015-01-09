@@ -1,8 +1,8 @@
 # Overview
 
 * These are some rough notes on a Git workflow that uses rebasing instead of merging for feature branches.
-* **This is an incomplete work in progress**  It was originally copied from https://gist.github.com/17twenty/6733076 (the best writeup I could find), and then modified.  Some things are still not completely accurate, and some I (Chad Woolley) don't fully agree with (e.g. using tags)
 * There is now a brief section at the end on how to handle production release branches (which, like master, are **never** rebased).  Essentially, these can just be branches off of a stable master branch revision.
+* **This is an incomplete work in progress**  It was originally copied from https://gist.github.com/17twenty/6733076 (the best writeup I could find), and then modified.  Some things are still not completely accurate, and some I (Chad Woolley) don't fully agree with (e.g. using tags)
 * I (Chad Woolley) am working on [a tool, 'gitrflow'](https://github.com/thewoolleyman/gitrflow) to support this workflow, as well as some [documentation on why rebasing is preferred for feature branches](https://github.com/thewoolleyman/gitrflow/blob/master/readme/goals_and_philosophy.md).
 * Finally, an alternative to feature branches (when they are used to hide incomplete features in production) is [Feature Flags/Toggles](http://en.wikipedia.org/wiki/Feature_toggle).
 
