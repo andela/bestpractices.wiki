@@ -1,4 +1,11 @@
-TODO: flesh out, add links
+TODO: flesh out, add more links
+
+# Overview
+
+## Links
+
+* This is a good site by a very experienced remote pair programmer:  http://remotepairprogramming.com/
+* Here's another site that isn't currently updated, but has good info too:  http://www.wideteams.com/
 
 # Hardware
 
