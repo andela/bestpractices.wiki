@@ -2,7 +2,7 @@
 
 * These are some rough notes on a Git workflow that uses rebasing instead of merging for feature branches.
 * **This is an incomplete work in progress**  It was originally copied from https://gist.github.com/17twenty/6733076 (the best writeup I could find), and then modified.  Some things are still not completely accurate, and some I (Chad Woolley) don't fully agree with (e.g. using tags)
-* It also doesn't cover how to handle production release branches (which, like master, are **never** rebased).  Essentially, these can just be branches off of a stable master branch revision.
+* There is now a brief section at the end on how to handle production release branches (which, like master, are **never** rebased).  Essentially, these can just be branches off of a stable master branch revision.
 * I (Chad Woolley) am working on [a tool, 'gitrflow'](https://github.com/thewoolleyman/gitrflow) to support this workflow, as well as some [documentation on why rebasing is preferred for feature branches](https://github.com/thewoolleyman/gitrflow/blob/master/readme/goals_and_philosophy.md).
 * Finally, an alternative to feature branches (when they are used to hide incomplete features in production) is [Feature Flags/Toggles](http://en.wikipedia.org/wiki/Feature_toggle).
 
@@ -276,3 +276,28 @@ Up to you. Github does `git merge --no-ff` so that the commit message indicates
 the pull request number. This is useful information to have, don't just throw
 away history for the sake of it. You never know what will be useful to look at
 in the future.
+
+# Production Release Branches
+
+## Purpose of Prod Release Branches
+
+Production release branches are intended to be a "stable" fork of the code.  It allows you to:
+
+* Prepare code for a production release in isolation, while still being able to commit new code to master without the risk of breaking the production release.
+* Make final tweaks (e.g. cherry pick changes from master or other branches) to prepare for the production deploy.
+* After the release is in production, make subsequent hotfixes and further releases from the same branch, ensuring it is completely stable and unchanged other than the hotfix.
+
+## Rules for Prod Release Branches
+
+* They are **NEVER** rebased or force pushed.  This would go against their goal of stability and repeatability.  The only changes made to them are to make minor bug fixes or tweaks, ideally cherry picked from master or merged in from a hotfix branch (which can also be merged to master).
+* Naming Conventions:  It's good to name them consistently, and use a date which is the target release date, or a branch date.  E.g. `prod-release-2015-01-15`.  You could also use [Semantic Versioning](http://semver.org/), e.g. `v1.0` (leave off patch version, that's included in a tag, see below)
+* Tags: It's a good idea to create a tag for the revision that actually gets deployed to master, with incrementing numbers.  If you make multiple releases from the same prod release branch, you can increment the tag number.  E.g. `prod-release-2015-01-15-1`, `prod-release-2015-01-15-2`.  Or with Semantic Versioning, just tag the first release from the branch the same as the tag (`1.0.0`), then subsequent releases bump the patch version (e.g. `1.0.1`, `1.0.2`).
+* The general idea is that tags and branches should sort chronologically.
+
+## References
+
+The following pages have some info on prod release branches, search for 'prod' or 'release'.  The important thing to remember when reading them is that we **do not use a develop branch, we make branches directly off of master**.  Other than that, the information these pages have on release branches and hotfix branches is relevant:
+
+* https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow
+* http://nvie.com/posts/a-successful-git-branching-model/
+
