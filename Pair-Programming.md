@@ -23,6 +23,14 @@
 * Have fun!
 * Take breaks often, and at the same time as your pair! 
 
+# Tips
+
+Consider doing TDD with Ping Pong Pairing: http://c2.com/cgi/wiki?PairProgrammingPingPongPattern
+
+* One person writes a failing test.  Say "Ping" and switch drivers
+* Other person makes the test pass, then writes the next failing test.  Say "Pong" and switch drivers
+* Repeat...
+
 # Remote Pairing
 
 There's a separate page on [Remote Pairing](https://github.com/andela/bestpractices/wiki/Remote-Pairing)
