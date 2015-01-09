@@ -1,0 +1,1 @@
+Moved to https://github.com/andela/bestpractices/wiki/Git-Workflow
