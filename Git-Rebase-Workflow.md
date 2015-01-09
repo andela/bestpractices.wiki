@@ -291,7 +291,7 @@ Production release branches are intended to be a "stable" fork of the code.  It 
 
 * They are **NEVER** rebased or force pushed.  This would go against their goal of stability and repeatability.  The only changes made to them are to make minor bug fixes or tweaks, ideally cherry picked from master or merged in from a hotfix branch (which can also be merged to master).
 * Naming Conventions:  It's good to name them consistently, and use a date which is the target release date, or a branch date.  E.g. `prod-release-2015-01-15`.  You could also use [Semantic Versioning](http://semver.org/), e.g. `v1.0` (leave off patch version, that's included in a tag, see below)
-* Tags: It's a good idea to create a tag for the revision that actually gets deployed to master, with incrementing numbers.  If you make multiple releases from the same prod release branch, you can increment the tag number.  E.g. `prod-release-2015-01-15-1`, `prod-release-2015-01-15-2`.  Or with Semantic Versioning, just tag the first release from the branch the same as the tag (`1.0.0`), then subsequent releases bump the patch version (e.g. `1.0.1`, `1.0.2`).
+* Tags: It's a good idea to create a tag for the revision that actually gets deployed to staging and then production, with incrementing numbers.  If you make multiple releases from the same prod release branch, you can increment the tag number.  E.g. `prod-release-2015-01-15-1`, `prod-release-2015-01-15-2`.  Or with Semantic Versioning, just tag the first release from the branch the same as the tag (`1.0.0`), then subsequent releases bump the patch version (e.g. `1.0.1`, `1.0.2`).
 * The general idea is that tags and branches should sort chronologically.
 
 ## References for Prod Release Branches
