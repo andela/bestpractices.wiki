@@ -2,7 +2,20 @@ TODO: flesh out, add links
 
 # Hardware
 
-* A good headset
+## Headset
+
+You need a good headset.  Earbuds with mics (e.g. iPod earbuds) are not always good, they especially tend to rub on your clothing and make a lot of noise for the other person.  Here's some examples:
+
+* Cheap analog headset: http://www.amazon.com/Plantronics-Audio-326-Stereo-Headset/dp/B001S2RCXW/ref=sr_1_5?s=electronics&ie=UTF8&qid=1419443996&sr=1-5
+* Very expensive, but this is a top-of-the-line headset, very comfortable: http://www.razerzone.com/gaming-audio/razer-carcharias-for-xbox-pc 
+
+## Audio Adapters/Splitters
+
+1. splits macbook apple TRRS jack type ( http://en.wikipedia.org/wiki/Phone_connector_(audio) ) to standard stereo/mic adapter: http://www.amazon.com/StarTech-com-headsets-separate-headphone-microphone/dp/B004SP0WAQ/ref=sr_1_3?ie=UTF8&qid=1418113706&sr=8-3&keywords=headset+adaptor 
+
+2. standard stereo splitter (use two for two headset/mic plugged on same machine): http://www.amazon.com/Belkin-Speaker-and-Headphone-Splitter/dp/B00009WQSR/ref=sr_1_1?ie=UTF8&qid=1417465533&sr=8-1&keywords=audio+splitters
+
+3. USB audio adapter (USB based alternative to #1, there's pros and cons to each, so it's good to have backup alternatives): http://www.amazon.com/Syba-SD-CM-UAUD-Adapter-C-Media-Chipset/dp/B001MSS6CS/ref=pd_bxgy_e_text_z
 
 # Software
 
