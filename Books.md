@@ -1,3 +1,5 @@
+Here are some books recommended by various team members. Not everything worth reading is on the internet!
+
 ## Jason's Recommended Books
 
 ### Programming
