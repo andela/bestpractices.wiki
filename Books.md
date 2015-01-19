@@ -1,4 +1,4 @@
-Here are some books recommended by various team members. Not everything worth reading is on the internet!
+Here are some books recommended by various team members.
 
 ## Jason's Recommended Books
 
