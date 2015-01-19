@@ -16,3 +16,9 @@
 - [The 7 Habits of Highly Effective People](http://www.amazon.com/7-Habits-Highly-Effective-People/dp/0935721800/ref=sr_1_1?s=books&ie=UTF8&qid=1421675523&sr=1-1&keywords=the+7+habits+of+highly+effective+people)
 - [The Six Pillars of Self-Esteem](http://www.amazon.com/Six-Pillars-Self-Esteem-Definitive-Leading/dp/0553374397/ref=sr_1_1?s=books&ie=UTF8&qid=1421675547&sr=1-1&keywords=the+six+pillars+of+self+esteem)
 - [Man's Search for Meaning](http://www.amazon.com/Mans-Search-Meaning-Viktor-Frankl/dp/080701429X/ref=sr_1_1?s=books&ie=UTF8&qid=1421675632&sr=1-1&keywords=man%27s+search+of+meaning)
+
+## Money
+- [The Millionaire Fastlane](http://www.amazon.com/Millionaire-Fastlane-Crack-Wealth-Lifetime/dp/0984358102/ref=sr_1_1?s=books&ie=UTF8&qid=1421675807&sr=1-1&keywords=the+millionaire+fastlane)
+- [Your Money or Your Life](http://www.amazon.com/Your-Money-Life-Transforming-Relationship/dp/0143115766/ref=sr_1_1?s=books&ie=UTF8&qid=1421675849&sr=1-1&keywords=your+money+or+your+life)
+- [The Millionaire Next Door](http://www.amazon.com/Millionaire-Next-Door-Surprising-Americas/dp/B005O7043M/ref=sr_1_1?s=books&ie=UTF8&qid=1421675872&sr=1-1&keywords=the+millionaire+next+door)
+- [Total Money Makeover](http://www.amazon.com/The-Total-Money-Makeover-Financial/dp/159555078X)
