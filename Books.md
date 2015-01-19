@@ -20,7 +20,7 @@
 - [The Six Pillars of Self-Esteem](http://www.amazon.com/Six-Pillars-Self-Esteem-Definitive-Leading/dp/0553374397/ref=sr_1_1?s=books&ie=UTF8&qid=1421675547&sr=1-1&keywords=the+six+pillars+of+self+esteem)
 - [Man's Search for Meaning](http://www.amazon.com/Mans-Search-Meaning-Viktor-Frankl/dp/080701429X/ref=sr_1_1?s=books&ie=UTF8&qid=1421675632&sr=1-1&keywords=man%27s+search+of+meaning)
 - [Influence](http://www.amazon.com/Influence-Psychology-Persuasion-Robert-Cialdini/dp/006124189X/ref=sr_1_1?s=books&ie=UTF8&qid=1421676038&sr=1-1&keywords=influence)
-- [Are your Lights On](http://www.amazon.com/Are-Your-Lights-Gerald-Weinberg-ebook/dp/B004WOXYV2/ref=sr_1_2?s=books&ie=UTF8&qid=1421679707&sr=1-2&keywords=are+your+lights+on&pebp=1421679716525&peasin=B004WOXYV2)
+- [Are your Lights On?](http://www.amazon.com/Are-Your-Lights-Gerald-Weinberg-ebook/dp/B004WOXYV2/ref=sr_1_2?s=books&ie=UTF8&qid=1421679707&sr=1-2&keywords=are+your+lights+on&pebp=1421679716525&peasin=B004WOXYV2)
 
 ## Money
 - [The Millionaire Fastlane](http://www.amazon.com/Millionaire-Fastlane-Crack-Wealth-Lifetime/dp/0984358102/ref=sr_1_1?s=books&ie=UTF8&qid=1421675807&sr=1-1&keywords=the+millionaire+fastlane)
