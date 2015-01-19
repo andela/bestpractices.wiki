@@ -10,3 +10,9 @@
 - [The Rails 4 Way](http://www.amazon.com/Rails-Way-Addison-Wesley-Professional-Ruby/dp/0321944275/ref=sr_1_1?s=books&ie=UTF8&qid=1421675109&sr=1-1&keywords=the+rails+4+way)
 - [The RSpec Book](http://www.amazon.com/RSpec-Book-Behaviour-Development-Cucumber/dp/1934356379/ref=sr_1_1?s=books&ie=UTF8&qid=1421675222&sr=1-1&keywords=rspec)
 - [The Agile Samurai](http://www.amazon.com/Agile-Samurai-Software-Pragmatic-Programmers/dp/1934356581/ref=sr_1_1?s=books&ie=UTF8&qid=1421675203&sr=1-1&keywords=the+agile+samurai)
+
+## Psychology/Personal Development
+- [How To Win Friends And Influence People](http://www.amazon.com/How-Win-Friends-Influence-People/dp/1439167346/ref=sr_1_1?s=books&ie=UTF8&qid=1421675503&sr=1-1&keywords=how+to+win+friends+and+influence+people)
+- [The 7 Habits of Highly Effective People](http://www.amazon.com/7-Habits-Highly-Effective-People/dp/0935721800/ref=sr_1_1?s=books&ie=UTF8&qid=1421675523&sr=1-1&keywords=the+7+habits+of+highly+effective+people)
+- [The Six Pillars of Self-Esteem](http://www.amazon.com/Six-Pillars-Self-Esteem-Definitive-Leading/dp/0553374397/ref=sr_1_1?s=books&ie=UTF8&qid=1421675547&sr=1-1&keywords=the+six+pillars+of+self+esteem)
+- [Man's Search for Meaning](http://www.amazon.com/Mans-Search-Meaning-Viktor-Frankl/dp/080701429X/ref=sr_1_1?s=books&ie=UTF8&qid=1421675632&sr=1-1&keywords=man%27s+search+of+meaning)
