@@ -8,4 +8,4 @@ Use [Karma](http://karma-runner.github.io/0.12/index.html) for running your test
 
 ## Test framework
 
-Use [Jasmine](http://jasmine.github.io/) or [Mocha](http://mochajs.org/) as your test framework.
+Use [Jasmine](http://jasmine.github.io/) as your test framework.
