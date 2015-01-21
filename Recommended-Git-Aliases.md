@@ -1,8 +1,11 @@
+Command aliases help you save time typing the same commands over and over.
+
 ```
 alias gs='git status '
 alias ga='git add '
 alias gb='git branch '
 alias gc='git commit'
+alias gca='git commit -a'
 alias gd='git diff'
 alias go='git checkout '
 alias gk='gitk --all&'
