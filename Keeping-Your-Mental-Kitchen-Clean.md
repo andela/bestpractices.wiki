@@ -1,3 +1,5 @@
+## The Kitchen Analogy
+
 Every good cook knows it's easier, faster and more enjoyable to work in a clean kitchen than a messy one. Food scraps and dishes left out on the counter pile up and get in your way, slowing you down and confusing you. You have to *think* about each dirty pot every time you look at it, even if only for a millisecond. Better to wash each dish right when you're done, and throw away each food scrap right when you're done chopping that vegetable. (And better to keep a refuse bowl right there on the counter rather than making separate walks to the trash can every two seconds.)
 
 If your working environment is a kitchen, you'll be able to code more quickly and enjoyably if you keep it clean. I mean this in the sense that you should keep your physical working environment clean and neat, but not just that. You should keep your computer and consciousness tidy as well.
