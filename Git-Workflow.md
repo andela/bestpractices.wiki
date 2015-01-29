@@ -41,7 +41,6 @@ work on a feature branch at a time.
 because only one person at a time is working on it.
 
 
-**Normally, you can work on master, unless you think you will break something.**
 ```
 # everything is happy and up-to-date in master
 git status # make sure your working directory is clean
@@ -77,10 +76,8 @@ git pull --rebase # to get any changes that have happened on master since you st
 git push [origin master]
 ```
 
-**If you think there's a chance you may break something use a feature branch
-instead of doing the commit on master.**
 
-So, use this flow to get on a feature branch, or if you're already on one.
+Use this flow to get on a feature branch, or if you're already on one.
 
 ```
 # let's branch to make changes (omit the -b if the branch already exists)
