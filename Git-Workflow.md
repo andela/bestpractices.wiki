@@ -35,9 +35,9 @@ Or, as Zach Holman succinctly put it:
 
 **IMPORTANT PREREQUISITES:**
 
-* With this workflow, only **ONE PERSON OR PAIR AT A TIME** should
-work on a feature branch concurrently.
-* After a rebase, you will be required to force push - this is OK
+* With this workflow, only **ONE PERSON OR PAIR** should
+work on a feature branch at a time.
+* After a rebase onto a feature branch, you will be required to force push to that branch. This is OK
 because only one person at a time is working on it.
 
 
