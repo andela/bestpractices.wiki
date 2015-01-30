@@ -38,5 +38,5 @@
   - [ ] Run `git config --global core.excludesfile ~/.gitignore`
   - [ ] Create a `.gitignore` file in your home directory and add `.idea`.
   - [ ] Save the file and run `git status` to see it's ignored.
-  - [ ] `git add .`, `git commit -m "message" and `git push` from your project folder.
+  - [ ] `git add .`, `git commit -m "message"` and `git push` from your project folder.
 
