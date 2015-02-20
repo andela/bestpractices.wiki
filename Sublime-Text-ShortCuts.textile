@@ -1,0 +1,71 @@
+h1. Sublime Text - Useful Shortcuts (Mac OS X)
+
+h2. General
+
+| *âŒ˜T* | go to file |
+| *âŒ˜âŒƒP* | go to project |
+| *âŒ˜R* | go to methods |
+| *âŒƒG* | go to line |
+| *âŒ˜KB* | toggle side bar |
+| *âŒ˜â‡§P* | command prompt |
+| *âŒƒ `* | python console |
+| *âŒ˜â‡§N* | new window (useful for new project) |
+
+h2. Editing
+
+| *âŒ˜L* | select line (repeat select next lines) |
+| *âŒ˜D* | select word (repeat select others occurrences in context for multiple editing) |
+| *âŒƒâ‡§M* | select content into brackets |
+| *âŒ˜â‡§â†©* | insert line before |
+| *âŒ˜â†©* | inter line after |
+| *âŒƒâ‡§K* | delete line |
+| *âŒ˜KK* | delete from cursor to end of line |
+| *âŒ˜KâŒ«* | delete from cursor to start of line |
+| *âŒ˜â‡§D* | duplicate line(s) |
+| *âŒ˜J* | join lines |
+| *âŒ˜KU* | upper case |
+| *âŒ˜KL* | lower case |
+| *âŒ˜ /* | comment |
+| *âŒ˜âŒ¥ /* | block comment |
+| *âŒ˜Y* | redo or repeat |
+| *âŒ˜â‡§V* | past and ident |
+| *âŒƒ space* | autocomplete (repeat to select next suggestion) |
+| *âŒƒM* | jump to matching brackets |
+| *âŒ˜U* | soft undo (movement undo) |
+| *âŒ˜â‡§U* | soft redo (movement redo) |
+
+h2. XML/HTML
+
+| *âŒ˜â‡§A* | select content into tag |
+| *âŒ˜âŒ¥ .* | close tag |
+
+h2. Find/Replace
+
+| *âŒ˜F* | find |
+| *âŒ˜âŒ¥F* | replace |
+| *âŒ˜âŒ¥G* | find next occurrence of current word |
+| *âŒ˜âŒƒG* | select all occurrences of current word for multiple editing |
+| *âŒ˜â‡§F* | find in files |
+
+h2. Splits/Tabs
+
+| *âŒ˜âŒ¥1* | single column |
+| *âŒ˜âŒ¥2* | two columns |
+| *âŒ˜âŒ¥5* | grid (4 groups) |
+| *âŒƒ[1,2,3,4]* | focus group |
+| *âŒƒâ‡§[1,2,3,4]* | move file to group |
+| *âŒ˜[1,2,3...]* | select tab |
+
+h2. Bookmarks
+
+| *âŒ˜F2* | toggle bookmark |
+| *F2* | next bookmark |
+| *â‡§F2* | previous bookmark |
+| *âŒ˜â‡§F2* | clear bookmarks |
+
+h2. Marks
+
+| *âŒ˜K space* | set mark // âŒ˜K; for me |
+| *âŒ˜KW* | delete from cursor to mark |
+| *âŒ˜KA* | select from cursor to mark |
+| *âŒ˜KG* | clear mark |
