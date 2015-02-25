@@ -32,3 +32,7 @@ You need a good headset.  Earbuds with mics (e.g. iPod earbuds) are not always g
   * TODO: Details on opening ports via VPN or SSH Tunnels
 * Skype
   * ScreenHero isn't the greatest for voice chat, because it drops if screenhero drops.  It can be better to have VOIP over a different app so it stays up.  Skype also auto-reconnects, which is nice.
+
+# Instructions to setup for two pair headsets connected to a single machine
+
+TODO: Fill this out in detail
