@@ -46,7 +46,20 @@
 
 ## Installing Yosemite from scratch
 
-### Example H3
+### Create a Bootable USB Flash Drive
+- [ ] Plug in your USB drive into the computer and open Disk Utility (in Applications).
+- [ ] Select the USB drive from the left sidebar and click on Erase tab.
+- [ ] Choose Mac OS Extended (Journaled) in the format box and let the name be Untitled (default).
+- [ ] Now click on Erase button and wait until the format process completes.
+- [ ] Then choose Partition tab and select 1 Partition from Partition Layout dropdown menu. Click on Option and ensure GUID Partition Table is selected as the partition scheme, with its name set to Untitled.
+- [ ] After downloading the OS X 10.10 Yosemite installer from the Mac App Store, just quit the installer.
+- [ ] Launch the Terminal app (in Applications/Utilities) and type or paste the following command in, and then hit Enter:
+
+```
+$ sudo /Applications/Install\ OS\ X\ Yosemite.app/Contents/Resources/createinstallmedia --volume /Volumes/MyVolume --applicationpath /Applications/Install\ OS\ X\ Yosemite.app
+```
+
+- [ ] This will create the bootable USB flash drive. This takes between 10-20 minutes. Do not interrupt the Terminal or eject the flash drive during the process. Once the process completes, you will see the message "Copy Complete. Done."
 
 * TODO: ...
 
