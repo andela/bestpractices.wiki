@@ -61,11 +61,15 @@ $ sudo /Applications/Install\ OS\ X\ Yosemite.app/Contents/Resources/createinsta
 
 - [ ] This will create the bootable USB flash drive. This takes between 10-20 minutes. Do not interrupt the Terminal or eject the flash drive during the process. Once the process completes, you will see the message "Copy Complete. Done."
 
-* TODO: ...
-
-```
-$ example command line
-```
+### Clean Install OS X Yosemite on Your Mac
+- [ ] Ensure the bootable USB flash drive is plugged into your Mac and restart the computer. As soon as the start-up chime plays, press the Option key (Alt).
+- [ ] Choose the USB drive on the start-up drive selection screen and hit Enter/Return on the keyboard.
+- [ ] Wait until the Yosemite installer appears on screen. This could take a few seconds or minutes.
+- [ ] Click on Disk Utility and then hit Continue.
+- [ ] Click on Macintosh HD from the left hand-side pane and then hit Erase tab on the top-right portion of the window. Leave all the settings at their default values and then hit Erase button at the bottom right. This will wipe all files stored on your startup hard drive.
+- [ ] When the erasing process is complete, return to the first screen where you selected Disk Utility. Now click on Install OS X and then hit Continue.
+- [ ] Choose the Macintosh HD partition you erased and then click Install.
+- [ ]If you have followed all the steps correctly, your computer should now boot right into the newly installed operating system, OS X Yosemite, and you could cherish its stunning new UI.
 
 ## Running Sprout-wrap on a fresh Yosemite
 
