@@ -69,7 +69,7 @@ $ sudo /Applications/Install\ OS\ X\ Yosemite.app/Contents/Resources/createinsta
 - [ ] Click on Macintosh HD from the left hand-side pane and then hit Erase tab on the top-right portion of the window. Leave all the settings at their default values and then hit Erase button at the bottom right. This will wipe all files stored on your startup hard drive.
 - [ ] When the erasing process is complete, return to the first screen where you selected Disk Utility. Now click on Install OS X and then hit Continue.
 - [ ] Choose the Macintosh HD partition you erased and then click Install.
-- [ ]If you have followed all the steps correctly, your computer should now boot right into the newly installed operating system, OS X Yosemite, and you could cherish its stunning new UI.
+- [ ] If you have followed all the steps correctly, your computer should now boot right into the newly installed operating system, OS X Yosemite, and you could cherish its stunning new UI.
 
 ## Running Sprout-wrap on a fresh Yosemite
 - [ ] Visit the Sprout-wrap github page https://github.com/pivotal-sprout/sprout-wrap and follow the instructions there or simply do:
