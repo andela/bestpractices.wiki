@@ -72,7 +72,24 @@ $ sudo /Applications/Install\ OS\ X\ Yosemite.app/Contents/Resources/createinsta
 - [ ]If you have followed all the steps correctly, your computer should now boot right into the newly installed operating system, OS X Yosemite, and you could cherish its stunning new UI.
 
 ## Running Sprout-wrap on a fresh Yosemite
-
-TODO: ...
+- [ ] Visit the Sprout-wrap github page https://github.com/pivotal-sprout/sprout-wrap and follow the instructions there or simply do:
+  - [ ] Open the terminal and install command line tools
+        ```
+        $ xcode-select --install
+        ```
+  - [ ] Clone the sprout-wrap project and navigate into the folder
+        ```
+        $ clone https://github.com/pivotal-sprout/sprout-wrap.git
+        $ cd sprout-wrap
+        ```
+  - [ ] Install soloist & and other required gems
+        ```
+        $ sudo gem install bundler
+        $ sudo bundle
+        ```
+  - [ ] Run soloist - at this point you may want to grab a cup of coffee and visit the bahamas. Soloist can take from 10 minutes to 2 hours to complete :coffee: :laughing: 
+        ```
+        $ bundle exec soloist
+        ```
 
 ### etc...
