@@ -6,8 +6,8 @@
 * Moderator’s computer
 
 ##Connecting with Ops
-Tech has projector and related equipment booked every Wednesday from 5pm - 7:30pm
-Contact Gbenga Osowe for necessary equipment
+* Tech has projector and related equipment booked every Wednesday from 5pm - 7:30pm  
+* Contact Gbenga Osowe for necessary equipment
 
 ##Time of set up
 Set up should be complete by 5:30PM every Wednesday
