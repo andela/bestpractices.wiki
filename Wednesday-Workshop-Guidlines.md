@@ -2,8 +2,8 @@
 
 #Organizing Workshop Wednesdays
 ##Basic Requirements 
-*Projector and the connecting table.
-*Moderator’s computer
+* Projector and the connecting table.  
+* Moderator’s computer
 
 ##Connecting with Ops
 Tech has projector and related equipment booked every Wednesday from 5pm - 7:30pm
@@ -18,8 +18,8 @@ The communication channel for the event should be a short broadcast on the gener
 ##Selecting an Moderator 
 The moderator for a week shall nominate a new moderator for the next week immediately after the workshop and will also make him/herself available for the next week.
 This will mean a moderator has 2 weeks to participate in the organization of the workshop.
-*The week he/she get selected selects him/her.
-*The week he/she selects a new moderator.
+* The week he/she get selected selects him/her.  
+* The week he/she selects a new moderator.
 
 On the week he/she is selected, he/she will work hand in hand with the previous moderator to make sure everything runs smoothly.
 
