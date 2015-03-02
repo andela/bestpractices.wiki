@@ -2,8 +2,8 @@
 
 #Organizing Workshop Wednesdays
 ##Basic Requirements 
-Projector and the connecting table.
-Moderator’s computer
+*Projector and the connecting table.
+*Moderator’s computer
 
 ##Connecting with Ops
 Tech has projector and related equipment booked every Wednesday from 5pm - 7:30pm
