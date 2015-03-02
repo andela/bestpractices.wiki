@@ -32,3 +32,4 @@
 | look up a word in the dictionary |                     cntrl+cmd+D |
 | To jump across whole word quickly |                   opt+left or right arrow |
 | To select whole word at a time |                            shift+opt+left or right arrow |
+| To reopen closed chrome tab    |                      shift+cmd+T |
