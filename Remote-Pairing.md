@@ -35,4 +35,6 @@ You need a good headset.  Earbuds with mics (e.g. iPod earbuds) are not always g
 
 # Instructions to setup for two pair headsets connected to a single machine
 
+
+
 TODO: Fill this out in detail
