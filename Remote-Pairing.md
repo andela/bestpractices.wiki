@@ -35,6 +35,13 @@ You need a good headset.  Earbuds with mics (e.g. iPod earbuds) are not always g
 
 # Instructions to setup for two pair headsets connected to a single machine
 
+* Plug in standard stereo/mic adapter: http://www.amazon.com/StarTech-com-headsets-separate-headphone-microphone/dp/B004SP0WAQ/ref=sr_1_3?ie=UTF8&qid=1418113706&sr=8-3&keywords=headset+adaptor  into your audio port of your machine
+
+* Plug in two of the standard stereo splitter (http://www.amazon.com/Belkin-Speaker-and-Headphone-Splitter/dp/B00009WQSR/ref=sr_1_1?ie=UTF8&qid=1417465533&sr=8-1&keywords=audio+splitters), one into the mic port and the other into the stereo port
+
+* Plug in the mic jacks of the two headsets into the splitter connected to the mic port of the black splitter and the stereo jacks of the headsets are plugged into the splitter connected to the stereo port of the black splitter.
+
+* Go to system preferences > sound on your machine and make sure it is setup to use external microphone as input
 
 
-TODO: Fill this out in detail
+
