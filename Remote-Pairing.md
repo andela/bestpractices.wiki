@@ -44,4 +44,4 @@ You need a good headset.  Earbuds with mics (e.g. iPod earbuds) are not always g
 * Go to system preferences > sound on your machine and make sure it is setup to use external microphone as input
 
 
-
+https://drive.google.com/file/d/0B3010X0Jg_HLRzViV293QThSQ3g1WFZuSktHd0JxSjVlWGdj/view?usp=sharing
