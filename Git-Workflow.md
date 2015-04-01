@@ -113,7 +113,8 @@ then it is fine to force push, because nobody else should have changed it.
 ```
 # optional: feel free to rebase within your feature branch at will.
 #           ok to rebase after pushing if your team can handle it!
-git rebase -i origin/master
+#           Google for more details on interactive rebase.
+git rebase -i <SHA you are rebasing against, NOT necessarily origin/master>
 
 # merge when done developing.
 # --no-ff preserves feature history and easy full-feature reverts
