@@ -15,7 +15,7 @@ Set up should be complete by 5:30PM every Wednesday
 ##Communication of Events
 The communication channel for the event should be a short broadcast on the general channel to bring everyone to order and subsequent responses should be a direct message to the moderator of the particular week.
 
-##Selecting an Moderator 
+##Selecting a Moderator 
 The moderator for a week shall nominate a new moderator for the next week immediately after the workshop and will also make him/herself available for the next week.
 This will mean a moderator has 2 weeks to participate in the organization of the workshop.
 * The week he/she is selected.  
