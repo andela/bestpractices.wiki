@@ -15,7 +15,7 @@
 | Move among tabs in most OS X programs | Hold down <kbd>Shift</kbd> and <kbd>Cmd</kbd>, then <kbd>[</kbd> and <kbd>]</kbd> |
 | Copy a selection from the command line | Hold down <kbd>Shift</kbd> and <kbd>Ctrl</kbd> (Mac users: <kbd>Shift</kbd> and <kbd>Cmd</kbd>), then <kbd>C</kbd> |
 | Paste a selection to the command line | Hold down <kbd>Shift</kbd> and <kbd>Ctrl</kbd> (Mac users: <kbd>Shift</kbd> and <kbd>Cmd</kbd>), then <kbd>V</kbd> |
-| flip between open applications |                                   cmd+tab |
+| flip between open applications |                                   <kbd>Cmd</kbd> + <kbd>Tab</kbd> |
 | flip between windows in current application |                 cmd+` |
 | minimize current window |                                cmd+m |
 | close current window |                                     cmd+w |
