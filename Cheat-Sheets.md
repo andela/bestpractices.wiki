@@ -21,7 +21,7 @@
 | close current window |                                     cmd+w |
 | open preference or settings window in current app |         cmd+, |
 | hide and unhide the dock |                           cmd+opt+D |
-| activate spotlight                                    cmd+space |
+| activate spotlight |                                   cmd+space |
 | select safari or chrome address/URL field to enter |        cmd+L |
 | check for information on a particular file |                       cmd+I |
 | open a file in its native application(without clicking, in finder) |     cmd+down arrow |
