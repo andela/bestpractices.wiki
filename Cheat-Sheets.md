@@ -16,7 +16,7 @@
 | Copy a selection from the command line | Hold down <kbd>Shift</kbd> and <kbd>Ctrl</kbd> (Mac users: <kbd>Shift</kbd> and <kbd>Cmd</kbd>), then <kbd>C</kbd> |
 | Paste a selection to the command line | Hold down <kbd>Shift</kbd> and <kbd>Ctrl</kbd> (Mac users: <kbd>Shift</kbd> and <kbd>Cmd</kbd>), then <kbd>V</kbd> |
 | flip between open applications |                                   <kbd>Cmd</kbd> + <kbd>Tab</kbd> |
-| flip between windows in current application |                 cmd+` |
+| flip between windows in current application |                 <kbd>Cmd</kbd> + <kbd>`</kbd> |
 | minimize current window |                                cmd+m |
 | close current window |                                     cmd+w |
 | open preference or settings window in current app |         cmd+, |
