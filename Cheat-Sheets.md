@@ -33,5 +33,5 @@
 | To jump across whole word quickly |                   opt+left or right arrow |
 | To select whole word at a time |                            shift+opt+left or right arrow |
 | To reopen closed chrome tab    |                      shift+cmd+T |
-| To jump to the beginning of the current command input | <kbd>Ctrl</kbd> + A |
-| To jump to the end of the current command input | <kbd>Ctrl</kbd> + E |
+| To jump to the beginning of the current command input in Terminal | <kbd>Ctrl</kbd> + A |
+| To jump to the end of the current command input in Terminal | <kbd>Ctrl</kbd> + E |
