@@ -38,3 +38,9 @@ Here are some books recommended by various team members.
 
 ## Tunde's Recommended Books
 - [Are Your Lights On?](http://www.amazon.com/Are-Your-Lights-Figure-Problem/dp/0932633161/ref=sr_1_1?s=books&ie=UTF8&qid=1421700655&sr=1-1&keywords=are+your+lights+on)
+
+## Amy's Recommended Books
+
+### Programming
+- [Clean Code](https://www.ebooks-it.net/ebook/clean-code)
+- [The Art of Readable Code](https://www.ebooks-it.net/ebook/the-art-of-readable-code)
