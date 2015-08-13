@@ -42,5 +42,5 @@ Here are some books recommended by various team members.
 ## Amy's Recommended Books
 
 ### Programming
-- [Clean Code](https://www.ebooks-it.net/ebook/clean-code)
-- [The Art of Readable Code](https://www.ebooks-it.net/ebook/the-art-of-readable-code)
+- [Clean Code](http://www.amazon.com/Clean-Code-Handbook-Software-Craftsmanship/dp/0132350882)
+- [The Art of Readable Code](http://www.amazon.com/Art-Readable-Code-Theory-Practice/dp/0596802293)
