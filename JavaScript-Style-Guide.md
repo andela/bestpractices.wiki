@@ -4,5 +4,5 @@ Code that's consistently formatted is also simply nicer to look at and more enjo
 
 Here's a number of good JavaScript style guide to reference:
 * [Airbnb JS Style Guide](https://github.com/airbnb/javascript)
-* [Idiomatic.js](https://github.com/rwldrn/idiomatic.js/)
+* [Idiomatic.js: Principles of Writing Consistent, Idiomatic JavaScript](https://github.com/rwldrn/idiomatic.js/)
 * [Google JS Style Guide](http://google-styleguide.googlecode.com/svn/trunk/javascriptguide.xml)
