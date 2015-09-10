@@ -2,7 +2,7 @@ It's important to write JavaScript (and code in any language) in a way that conf
 
 Code that's consistently formatted is also simply nicer to look at and more enjoyable to work with. It's like living in a clean house.
 
-Here's a number of good JavaScript style guide to reference:
-* [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript)
+Here's a number of good JavaScript style guides to reference:
 * [Idiomatic.js: Principles of Writing Consistent, Idiomatic JavaScript](https://github.com/rwldrn/idiomatic.js/)
+* [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript)
 * [Google JavaScript Style Guide](http://google-styleguide.googlecode.com/svn/trunk/javascriptguide.xml)
