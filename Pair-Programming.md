@@ -19,7 +19,7 @@
 
 * Communicate!
 * The "driver" should be **talking constantly**, explaining what they are doing and why.  A silent pair is not a good pair.
-* Don't be afraid to stop the pair and ask questions.  There's no dumb question, novice questions are good.  Just by asking "why in the heck are you doing THAT?", a "novice" programmer can make a "master" programmer think twice, and prevent her from going down a rathole, saving hours, days, maybe even weeks!
+* Don't be afraid to stop the pair and ask questions.  There's no dumb question, novice questions are good.  Just by asking "why in the heck are you doing THAT?", a "novice" programmer can make a "master" programmer think twice, and prevent them from going down a rathole, saving hours, days, maybe even weeks!
 * Have fun!
 * Take breaks often, and at the same time as your pair! 
 
