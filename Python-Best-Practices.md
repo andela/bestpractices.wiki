@@ -41,7 +41,7 @@ local is read-only , when you access it , it will return a copy
 global is writeable
 ```
 
-easy_insall & pip : Python's package managers, use `pip`
+easy_install & pip : Python's package managers, use `pip`
 
 ### Unicode
 
@@ -98,7 +98,7 @@ easy_insall & pip : Python's package managers, use `pip`
  # create a concatenated string from 0 to 19 (e.g. "012..1819")
  nums = ""
  for n in range(20):
-  nums += str(n)   # slow and inefficient , because string is immutable types
+  nums += str(n)   # slow and inefficient , because a string is immutable
  print nums
  ```
  
