@@ -1,4 +1,4 @@
-You can add these to your `~/.bashrc` or `~/.zshrc`:
+You can add these to your `~/.bash_profile`, `~/.bashrc` or `~/.zshrc`:
 
 ```
 alias gs='git status '
