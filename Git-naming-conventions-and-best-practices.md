@@ -57,55 +57,17 @@ The description of the PR should contain the following headings and correspondin
 Atomic commits should be made with the format:
 
 ```
-<type>(<scope>): <subject>``<BLANK LINE> <body> <BLANK LINE> <footer>
-
+[story-type #[pivotal-tracker-id]] Description of task that has been implemented.
 ```
 
-Any line cannot be longer than 100 characters, meaning be concise.
+`story-type` - Indicates the context of the branch. Should be one of:
 
-```<type>``` should be:
+- Feature
+- Bug
+- Chore
 
- * feature
- * bug
- * chore
- * release
- * refactor
- * documentation
- * style
- * test
-
-```<scope>``` should be something specific to the commit change. For example:
-
-costume
- * flight
- * fighting-style
- * fan-base
- * logo and so on.
-
-```<subject>``` text should:
-
- * use present tense: "save" not "saved" or "saving"
- * not capitalize first letter i.e no "Carry to safety"
- * not end with a dot (.)
-
-**Message body (optional)** If a body is to be written, it should:
-
- * written in present tense.
- * include the reason for change and difference in the previous behaviour
-
-**Message Footer** This should be used for referencing the issues using the following keywords: Start, Delivers, Fixes and Finishes. it should be inside a square bracket. Example:
+**Example**
 
 ```
-[Start #345]
+[Feature #111504652] Add status code assertion in tests
 ```
-
-or in a case of multiple issues:
-
-```
-[Finishes #5438233, #5891837, #4988398]
-```
-
-## Example
-
-chore(coveralls):add coveralls yml  
-[Finishes #153742460]
