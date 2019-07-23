@@ -11,6 +11,7 @@ Branches created should be named using the following format:
 - ft == Feature
 - bg == Bug
 - ch == Chore
+- rf == Refactor
 
 `story-summary` - Short 2-3 words summary about what the branch contains
 
